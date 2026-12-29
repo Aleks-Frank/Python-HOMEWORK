@@ -1,3 +1,3 @@
-# Домашнее задание 2
+# Домашнее задание 4
 
-Ссылка на условия задач: https://github.com/LizaKoch/lectures-python-2026/blob/main/notebooks/lecture4.ipynb
+Ссылка на условия задач: https://github.com/LizaKoch/lectures-python-2026/blob/main/notebooks/lecture10.ipynb
